@@ -1,0 +1,2 @@
+Run: curl -s -X GET "http://localhost:8080/api/doctors" | jq
+(Place output here after running)

@@ -1,0 +1,1 @@
+Screenshot of admin adding a doctor (form filled + success).

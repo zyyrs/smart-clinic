@@ -1,0 +1,2 @@
+Run: curl -s -G "http://localhost:8080/api/doctors" --data-urlencode "specialty=cardiology" | jq
+(Place output here after running)

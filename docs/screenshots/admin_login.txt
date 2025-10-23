@@ -1,0 +1,1 @@
+Take a screenshot of the admin login page showing URL and time.
